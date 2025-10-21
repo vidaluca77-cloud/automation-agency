@@ -1,0 +1,143 @@
+{
+  "organization": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AutoFlow Pro",
+    "url": "https://autoflowpro.netlify.app",
+    "logo": "https://autoflowpro.netlify.app/logo.png",
+    "description": "Agence d'automatisation B2B spécialisée dans Zapier et Make. Nous aidons les PME à automatiser leurs processus métier pour gagner du temps et améliorer leur productivité.",
+    "foundingDate": "2020",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "FR"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+33615472813",
+      "contactType": "customer service",
+      "email": "vidaluca77@gmail.com",
+      "availableLanguage": "French"
+    },
+    "sameAs": [
+      "https://facebook.com/autoflowpro",
+      "https://twitter.com/autoflowpro",
+      "https://linkedin.com/company/autoflowpro"
+    ],
+    "serviceArea": {
+      "@type": "Country",
+      "name": "France"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Services d'Automatisation",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Automatisation Zapier",
+            "description": "Connectez plus de 5000 applications automatiquement avec Zapier"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Workflows Make",
+            "description": "Créez des scénarios d'automatisation complexes avec Make"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Marketing Automation",
+            "description": "Automatisez vos campagnes marketing et votre nurturing"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Automatisation Comptable",
+            "description": "Automatisez la facturation, relances et rapprochements bancaires"
+          }
+        }
+      ]
+    }
+  },
+  "website": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AutoFlow Pro",
+    "url": "https://autoflowpro.netlify.app",
+    "description": "Agence d'automatisation B2B - Gagnez 10h/semaine avec Zapier et Make",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AutoFlow Pro"
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://autoflowpro.netlify.app/blog/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  },
+  "blog": {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Blog AutoFlow Pro",
+    "description": "Blog spécialisé en automatisation business et intelligence artificielle",
+    "url": "https://autoflowpro.netlify.app/blog/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AutoFlow Pro",
+      "url": "https://autoflowpro.netlify.app",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://autoflowpro.netlify.app/logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://autoflowpro.netlify.app/blog/"
+    }
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qu'est-ce que l'automatisation business ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "L'automatisation business consiste à utiliser des outils technologiques pour automatiser les tâches répétitives et les processus métier, permettant aux entreprises de gagner du temps, réduire les erreurs et améliorer leur productivité."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de temps puis-je économiser avec l'automatisation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nos clients économisent en moyenne 10 à 20 heures par semaine grâce à l'automatisation de leurs processus métier. Le gain de temps varie selon les processus automatisés et le volume d'activité."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel est le ROI de l'automatisation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le ROI moyen de nos projets d'automatisation est de 300% à 400% sur 6 mois. Les économies générées dépassent largement l'investissement initial dans la plupart des cas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels outils utilisez-vous pour l'automatisation ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nous utilisons principalement Zapier et Make (Integromat) pour l'automatisation, ainsi que des solutions d'intelligence artificielle comme ChatGPT pour des processus plus avancés. Nous nous adaptons aux outils existants de nos clients."
+        }
+      }
+    ]
+  }
+}

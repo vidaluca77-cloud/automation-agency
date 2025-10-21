@@ -1,0 +1,28 @@
+{
+  "default": {
+    "og:site_name": "AutoFlow Pro",
+    "og:type": "website",
+    "og:locale": "fr_FR",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@autoflowpro",
+    "twitter:creator": "@autoflowpro"
+  },
+  "homepage": {
+    "og:title": "AutoFlow Pro - Automatisez vos processus, Gagnez 10h/semaine",
+    "og:description": "Agence d'automatisation B2B - Gagnez 10h/semaine avec nos solutions Zapier et Make. Audit gratuit pour PME.",
+    "og:url": "https://autoflowpro.netlify.app/",
+    "og:image": "https://autoflowpro.netlify.app/images/og-homepage.jpg",
+    "twitter:title": "AutoFlow Pro - Automatisez vos processus, Gagnez 10h/semaine",
+    "twitter:description": "Agence d'automatisation B2B - Gagnez 10h/semaine avec nos solutions Zapier et Make. Audit gratuit pour PME.",
+    "twitter:image": "https://autoflowpro.netlify.app/images/og-homepage.jpg"
+  },
+  "blog": {
+    "og:title": "Blog AutoFlow Pro - Automatisation & Intelligence Artificielle",
+    "og:description": "Découvrez les dernières tendances en automatisation business, intelligence artificielle et optimisation des processus. Conseils d'experts pour PME et entrepreneurs.",
+    "og:url": "https://autoflowpro.netlify.app/blog/",
+    "og:image": "https://autoflowpro.netlify.app/images/og-blog.jpg",
+    "twitter:title": "Blog AutoFlow Pro - Automatisation & Intelligence Artificielle",
+    "twitter:description": "Découvrez les dernières tendances en automatisation business, intelligence artificielle et optimisation des processus.",
+    "twitter:image": "https://autoflowpro.netlify.app/images/og-blog.jpg"
+  }
+}

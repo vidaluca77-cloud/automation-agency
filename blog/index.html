@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog AutoFlow Pro - Découvrez les dernières tendances en automatisation business, intelligence artificielle et optimisation des processus. Conseils d'experts pour PME et entrepreneurs.">
+    <meta name="keywords" content="blog automatisation, intelligence artificielle, zapier, make, workflow, PME, productivité, business automation, IA, machine learning">
+    <title>Blog AutoFlow Pro - Automatisation & Intelligence Artificielle</title>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://autoflowpro.netlify.app/blog/">
+    <meta property="og:title" content="Blog AutoFlow Pro - Automatisation & Intelligence Artificielle">
+    <meta property="og:description" content="Découvrez les dernières tendances en automatisation business, intelligence artificielle et optimisation des processus. Conseils d'experts pour PME et entrepreneurs.">
+    <meta property="og:image" content="https://autoflowpro.netlify.app/blog/images/blog-og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://autoflowpro.netlify.app/blog/">
+    <meta property="twitter:title" content="Blog AutoFlow Pro - Automatisation & Intelligence Artificielle">
+    <meta property="twitter:description" content="Découvrez les dernières tendances en automatisation business, intelligence artificielle et optimisation des processus. Conseils d'experts pour PME et entrepreneurs.">
+    <meta property="twitter:image" content="https://autoflowpro.netlify.app/blog/images/blog-og-image.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://autoflowpro.netlify.app/blog/">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Blog AutoFlow Pro",
+        "description": "Blog spécialisé en automatisation business et intelligence artificielle",
+        "url": "https://autoflowpro.netlify.app/blog/",
+        "publisher": {
+            "@type": "Organization",
+            "name": "AutoFlow Pro",
+            "url": "https://autoflowpro.netlify.app",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://autoflowpro.netlify.app/logo.png"
+            }
+        },
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://autoflowpro.netlify.app/blog/"
+        }
+    }
+    </script>
+    
+    <!-- CSS Styles -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Couleurs principales modernes */
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --accent-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --success-gradient: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            
+            /* Couleurs solides */
+            --primary-blue: #667eea;
+            --primary-purple: #764ba2;
+            --accent-cyan: #4facfe;
+            --success-green: #43e97b;
+            --warning-orange: #ff9a56;
+            --error-red: #ff6b6b;
+            
+            /* Neutres modernes */
+            --white: #ffffff;
+            --gray-50: #f8fafc;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-300: #cbd5e1;
+            --gray-400: #94a3b8;
+            --gray-500: #64748b;
+            --gray-600: #475569;
+            --gray-700: #334155;
+            --gray-800: #1e293b;
+            --gray-900: #0f172a;
+            
+            /* Ombres modernes */
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            
+            /* Rayons de bordure */
+            --radius-sm: 0.375rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+            --radius-2xl: 1.5rem;
+            --radius-full: 9999px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: var(--gray-700);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* Header moderne avec glassmorphism */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: var(--shadow-lg);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.25rem 2rem;
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 800;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.02em;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--gray-600);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gradient);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a.active {
+            color: var(--primary-blue);
+        }
+
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 0.875rem 2rem;
+            border: none;
+            border-radius: var(--radius-full);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        /* Blog Hero Section */
+        .blog-hero {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 8rem 2rem 4rem;
+            text-align: center;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .blog-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><radialGradient id="a" cx="50%" cy="50%"><stop offset="0%" stop-color="%23ffffff" stop-opacity="0.1"/><stop offset="100%" stop-color="%23ffffff" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="300" fill="url(%23a)"/><circle cx="800" cy="300" r="200" fill="url(%23a)"/><circle cx="400" cy="700" r="250" fill="url(%23a)"/></svg>');
+            opacity: 0.3;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        .blog-hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .blog-hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .blog-hero p {
+            font-size: 1.375rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: var(--gray-50);
+            padding: 1rem 2rem;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .breadcrumb-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--gray-600);
+        }
+
+        .breadcrumb a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .breadcrumb a:hover {
+            color: var(--primary-purple);
+        }
+
+        /* Main Content */
+        .main-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 4rem;
+        }
+
+        /* Featured Articles */
+        .featured-articles {
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 2rem;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.02em;
+        }
+
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .article-card {
+            background: white;
+            border-radius: var(--radius-2xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--gray-200);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .article-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .article-image {
+            width: 100%;
+            height: 200px;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+        }
+
+        .article-content {
+            padding: 2rem;
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            font-size: 0.875rem;
+            color: var(--gray-500);
+        }
+
+        .article-category {
+            background: var(--success-gradient);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 0.75rem;
+        }
+
+        .article-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--gray-800);
+            line-height: 1.3;
+        }
+
+        .article-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .article-title a:hover {
+            color: var(--primary-blue);
+        }
+
+        .article-excerpt {
+            color: var(--gray-600);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-more {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .read-more:hover {
+            color: var(--primary-purple);
+            gap: 0.75rem;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: var(--gray-50);
+            padding: 2rem;
+            border-radius: var(--radius-2xl);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .sidebar h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--gray-800);
+        }
+
+        .sidebar-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .sidebar-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .category-list {
+            list-style: none;
+        }
+
+        .category-list li {
+            margin-bottom: 0.75rem;
+        }
+
+        .category-list a {
+            color: var(--gray-600);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            transition: color 0.3s ease;
+        }
+
+        .category-list a:hover {
+            color: var(--primary-blue);
+        }
+
+        .category-count {
+            background: var(--gray-200);
+            color: var(--gray-600);
+            padding: 0.25rem 0.5rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .newsletter-signup {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 2rem;
+            border-radius: var(--radius-xl);
+            text-align: center;
+        }
+
+        .newsletter-signup h4 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter-signup p {
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: var(--radius-lg);
+            font-size: 0.9rem;
+        }
+
+        .newsletter-form button {
+            background: white;
+            color: var(--primary-blue);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-lg);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gray-900);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem 2rem;
+            margin-top: 4rem;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: var(--primary-gradient);
+        }
+
+        footer p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: var(--gray-300);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .blog-hero {
+                padding: 6rem 1.5rem 3rem;
+            }
+
+            .blog-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .blog-hero p {
+                font-size: 1.125rem;
+            }
+
+            .main-content {
+                padding: 2rem 1.5rem;
+            }
+
+            .articles-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            nav {
+                padding: 1rem 1.5rem;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="/" class="logo">AutoFlow Pro</a>
+            <ul class="nav-links">
+                <li><a href="/#services">Services</a></li>
+                <li><a href="/#portfolio">Portfolio</a></li>
+                <li><a href="/#about">À propos</a></li>
+                <li><a href="/blog/" class="active">Blog</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul>
+            <a href="/#contact" class="cta-button">Audit Gratuit</a>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-content">
+            <a href="/">Accueil</a>
+            <span>›</span>
+            <span>Blog</span>
+        </div>
+    </div>
+
+    <!-- Blog Hero Section -->
+    <section class="blog-hero">
+        <div class="blog-hero-content">
+            <h1>Blog AutoFlow Pro</h1>
+            <p>Découvrez les dernières tendances en automatisation business, intelligence artificielle et optimisation des processus pour transformer votre entreprise.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-grid">
+            <div class="main-column">
+                <!-- Featured Articles -->
+                <section class="featured-articles">
+                    <h2 class="section-title">Articles à la Une</h2>
+                    
+                    <div class="articles-grid">
+                        <article class="article-card">
+                            <div class="article-image">🤖</div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <span class="article-category">IA & Machine Learning</span>
+                                    <span>15 Janvier 2024</span>
+                                </div>
+                                <h3 class="article-title">
+                                    <a href="/blog/ia-revolution-automatisation-2024.html">Comment l'IA Révolutionne l'Automatisation en 2024</a>
+                                </h3>
+                                <p class="article-excerpt">Découvrez les dernières innovations en intelligence artificielle qui transforment l'automatisation des processus métier. ChatGPT, GPT-4, et les nouvelles solutions IA pour PME.</p>
+                                <a href="/blog/ia-revolution-automatisation-2024.html" class="read-more">Lire la suite →</a>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <div class="article-image">⚡</div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <span class="article-category">Zapier</span>
+                                    <span>12 Janvier 2024</span>
+                                </div>
+                                <h3 class="article-title">
+                                    <a href="/blog/zapier-workflows-avances-2024.html">10 Workflows Zapier Avancés pour Gagner 20h/semaine</a>
+                                </h3>
+                                <p class="article-excerpt">Maîtrisez les workflows Zapier les plus puissants pour automatiser vos processus commerciaux. Cas d'usage concrets avec ROI calculé.</p>
+                                <a href="/blog/zapier-workflows-avances-2024.html" class="read-more">Lire la suite →</a>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <div class="article-image">📊</div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <span class="article-category">Analytics</span>
+                                    <span>10 Janvier 2024</span>
+                                </div>
+                                <h3 class="article-title">
+                                    <a href="/blog/automatisation-roi-pme.html">Comment Calculer le ROI de l'Automatisation pour votre PME</a>
+                                </h3>
+                                <p class="article-excerpt">Méthode complète pour calculer le retour sur investissement de vos projets d'automatisation. Formules, exemples concrets et outils de mesure.</p>
+                                <a href="/blog/automatisation-roi-pme.html" class="read-more">Lire la suite →</a>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <div class="article-image">🔧</div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <span class="article-category">Make</span>
+                                    <span>8 Janvier 2024</span>
+                                </div>
+                                <h3 class="article-title">
+                                    <a href="/blog/make-scenarios-complexes.html">Créer des Scénarios Make Complexes : Guide Complet</a>
+                                </h3>
+                                <p class="article-excerpt">Apprenez à créer des scénarios Make (Integromat) sophistiqués avec conditions logiques, boucles et gestion d'erreurs avancées.</p>
+                                <a href="/blog/make-scenarios-complexes.html" class="read-more">Lire la suite →</a>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <div class="article-image">🎯</div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <span class="article-category">Marketing</span>
+                                    <span>5 Janvier 2024</span>
+                                </div>
+                                <h3 class="article-title">
+                                    <a href="/blog/marketing-automation-2024.html">Marketing Automation 2024 : Les Tendances à Suivre</a>
+                                </h3>
+                                <p class="article-excerpt">Découvrez les nouvelles tendances du marketing automation : IA conversationnelle, personnalisation prédictive, et automation cross-channel.</p>
+                                <a href="/blog/marketing-automation-2024.html" class="read-more">Lire la suite →</a>
+                            </div>
+                        </article>
+
+                        <article class="article-card">
+                            <div class="article-image">💰</div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <span class="article-category">Finance</span>
+                                    <span>3 Janvier 2024</span>
+                                </div>
+                                <h3 class="article-title">
+                                    <a href="/blog/automatisation-comptabilite.html">Automatiser sa Comptabilité : Guide Pratique 2024</a>
+                                </h3>
+                                <p class="article-excerpt">Automatisez votre comptabilité de A à Z : facturation, relances, rapprochements bancaires, et reporting financier automatisé.</p>
+                                <a href="/blog/automatisation-comptabilite.html" class="read-more">Lire la suite →</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3>Catégories</h3>
+                    <ul class="category-list">
+                        <li><a href="/blog/categorie/ia-machine-learning.html">IA & Machine Learning <span class="category-count">8</span></a></li>
+                        <li><a href="/blog/categorie/zapier.html">Zapier <span class="category-count">12</span></a></li>
+                        <li><a href="/blog/categorie/make.html">Make (Integromat) <span class="category-count">10</span></a></li>
+                        <li><a href="/blog/categorie/marketing-automation.html">Marketing Automation <span class="category-count">6</span></a></li>
+                        <li><a href="/blog/categorie/analytics.html">Analytics & Reporting <span class="category-count">5</span></a></li>
+                        <li><a href="/blog/categorie/crm.html">CRM Automation <span class="category-count">7</span></a></li>
+                        <li><a href="/blog/categorie/finance.html">Finance & Comptabilité <span class="category-count">4</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>Articles Populaires</h3>
+                    <ul class="category-list">
+                        <li><a href="/blog/ia-revolution-automatisation-2024.html">L'IA Révolutionne l'Automatisation</a></li>
+                        <li><a href="/blog/zapier-workflows-avances-2024.html">10 Workflows Zapier Avancés</a></li>
+                        <li><a href="/blog/automatisation-roi-pme.html">Calculer le ROI de l'Automatisation</a></li>
+                        <li><a href="/blog/make-scenarios-complexes.html">Scénarios Make Complexes</a></li>
+                        <li><a href="/blog/marketing-automation-2024.html">Marketing Automation 2024</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="newsletter-signup">
+                        <h4>Newsletter</h4>
+                        <p>Recevez nos conseils d'experts en automatisation directement dans votre boîte mail.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Votre email" required>
+                            <button type="submit">S'abonner</button>
+                        </form>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AutoFlow Pro. Tous droits réservés. | <a href="/mentions-legales.html" style="color: var(--gray-300);">Mentions légales</a> | <a href="/politique-confidentialite.html" style="color: var(--gray-300);">Politique de confidentialité</a></p>
+            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">
+                Spécialistes en automatisation business | Zapier Expert | Make Certified Partner
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        let lastScrollTop = 0;
+        const header = document.querySelector('header');
+        
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Newsletter form submission
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            
+            // Here you would typically send the email to your backend
+            alert('Merci pour votre inscription ! Vous recevrez bientôt nos conseils d\'experts.');
+            this.reset();
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Add fade-in class to elements
+        document.querySelectorAll('.article-card').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

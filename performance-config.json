@@ -1,0 +1,67 @@
+{
+  "lighthouse": {
+    "performance": {
+      "target": 90,
+      "budget": {
+        "totalByteWeight": 1000000,
+        "totalRequestCount": 50,
+        "rtt": 100,
+        "throughput": 1000000
+      }
+    },
+    "accessibility": {
+      "target": 95
+    },
+    "bestPractices": {
+      "target": 90
+    },
+    "seo": {
+      "target": 95
+    }
+  },
+  "optimizations": {
+    "images": {
+      "formats": ["webp", "avif"],
+      "quality": 85,
+      "sizes": {
+        "mobile": "768w",
+        "tablet": "1024w",
+        "desktop": "1920w"
+      }
+    },
+    "fonts": {
+      "preload": true,
+      "display": "swap",
+      "fallbacks": ["Arial", "sans-serif"]
+    },
+    "css": {
+      "minify": true,
+      "critical": true,
+      "inline": false
+    },
+    "js": {
+      "minify": true,
+      "defer": true,
+      "async": true
+    }
+  },
+  "caching": {
+    "static": {
+      "maxAge": 31536000,
+      "immutable": true
+    },
+    "html": {
+      "maxAge": 3600,
+      "mustRevalidate": true
+    },
+    "api": {
+      "maxAge": 300,
+      "mustRevalidate": true
+    }
+  },
+  "compression": {
+    "gzip": true,
+    "brotli": true,
+    "minSize": 1024
+  }
+}

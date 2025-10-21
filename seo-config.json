@@ -1,0 +1,98 @@
+{
+  "site": {
+    "name": "AutoFlow Pro",
+    "description": "Agence d'automatisation B2B - Gagnez 10h/semaine avec Zapier et Make",
+    "url": "https://autoflowpro.netlify.app",
+    "logo": "https://autoflowpro.netlify.app/logo.png",
+    "phone": "+33615472813",
+    "email": "vidaluca77@gmail.com"
+  },
+  "social": {
+    "facebook": "https://facebook.com/autoflowpro",
+    "twitter": "https://twitter.com/autoflowpro",
+    "linkedin": "https://linkedin.com/company/autoflowpro",
+    "youtube": "https://youtube.com/autoflowpro"
+  },
+  "keywords": [
+    "automatisation",
+    "zapier",
+    "make",
+    "business automation",
+    "workflow",
+    "productivité",
+    "b2b",
+    "saas",
+    "intelligence artificielle",
+    "IA",
+    "marketing automation",
+    "comptabilité automatique",
+    "PME",
+    "entrepreneur",
+    "efficacité",
+    "gain temps",
+    "ROI",
+    "processus métier"
+  ],
+  "articles": [
+    {
+      "title": "Comment l'IA Révolutionne l'Automatisation en 2024",
+      "url": "/blog/ia-revolution-automatisation-2024.html",
+      "category": "IA & Machine Learning",
+      "keywords": ["intelligence artificielle", "IA", "automatisation", "ChatGPT", "GPT-4", "machine learning"]
+    },
+    {
+      "title": "10 Workflows Zapier Avancés pour Gagner 20h/semaine",
+      "url": "/blog/zapier-workflows-avances-2024.html",
+      "category": "Zapier",
+      "keywords": ["zapier", "workflows", "automatisation", "productivité", "PME"]
+    },
+    {
+      "title": "Comment Calculer le ROI de l'Automatisation pour votre PME",
+      "url": "/blog/automatisation-roi-pme.html",
+      "category": "Analytics",
+      "keywords": ["ROI", "automatisation", "PME", "retour investissement", "calcul"]
+    },
+    {
+      "title": "Créer des Scénarios Make Complexes : Guide Complet",
+      "url": "/blog/make-scenarios-complexes.html",
+      "category": "Make",
+      "keywords": ["make", "integromat", "scénarios", "automatisation", "workflow"]
+    },
+    {
+      "title": "Marketing Automation 2024 : Les Tendances à Suivre",
+      "url": "/blog/marketing-automation-2024.html",
+      "category": "Marketing",
+      "keywords": ["marketing automation", "2024", "tendances", "personnalisation", "cross-channel"]
+    },
+    {
+      "title": "Automatiser sa Comptabilité : Guide Pratique 2024",
+      "url": "/blog/automatisation-comptabilite.html",
+      "category": "Finance",
+      "keywords": ["comptabilité", "automatisation", "facturation", "relances", "rapprochement"]
+    }
+  ],
+  "schema": {
+    "organization": {
+      "@type": "Organization",
+      "name": "AutoFlow Pro",
+      "url": "https://autoflowpro.netlify.app",
+      "logo": "https://autoflowpro.netlify.app/logo.png",
+      "description": "Agence d'automatisation B2B spécialisée dans Zapier et Make",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "FR"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+33615472813",
+        "contactType": "customer service",
+        "email": "vidaluca77@gmail.com"
+      },
+      "sameAs": [
+        "https://facebook.com/autoflowpro",
+        "https://twitter.com/autoflowpro",
+        "https://linkedin.com/company/autoflowpro"
+      ]
+    }
+  }
+}

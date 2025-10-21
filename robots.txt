@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://autoflowpro.netlify.app/sitemap.xml
+
+# Pages importantes
+Allow: /blog/
+Allow: /blog/*.html
+
+# Fichiers à ne pas indexer
+Disallow: /success.html
+Disallow: /*.json$
+Disallow: /node_modules/
+Disallow: /.git/
+
+# Crawl-delay pour éviter la surcharge
+Crawl-delay: 1
